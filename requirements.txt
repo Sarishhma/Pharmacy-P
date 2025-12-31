@@ -1,0 +1,14 @@
+# requirements.txt - Basic Django packages
+Django==5.2.4
+djangorestframework==3.15.1
+django-cors-headers==4.4.0
+python-decouple==3.8
+stripe==7.6.0
+
+
+# If you need JWT (optional)
+djangorestframework-simplejwt==5.3.1
+
+# Other packages you might need
+Pillow==10.3.0  # For image handling
+whitenoise==6.6.0  # For static files in production
